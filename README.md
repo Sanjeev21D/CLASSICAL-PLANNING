@@ -1,8 +1,8 @@
 # ExpNo:10 Implementation of Classical Planning Algorithm
 
-Name: MANIKANDAN M
+Name: SANJEEV D
 
-Reg no: 212224040183
+Reg no: 212223040185
 
 DATE:03:12:2026
 # Algorithm or Steps Involved:
